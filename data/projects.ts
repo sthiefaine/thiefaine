@@ -2,17 +2,25 @@ import { CardWithIDType } from "@/types";
 
 export const projectsData: CardWithIDType[] = [
   {
-    id: 0,
-    title: "2hdp+",
-    url: "https://2hdp.vercel.app",
-    description: "2H de perdues en version améliorée.",
-    image: "/icons/projects/2hdp.jpg",
+    id: 13,
+    title: "La boite de chocolat",
+    url: "https://laboitedechocolat.clairdev.com",
+    description: "Site du podcast La boite de chocolat",
+    image: "/icons/projects/la-boite-de-chocolat.png",
+    color: "",
+  },
+  {
+    id: 14,
+    title: "Montpellier Bike",
+    url: "https://montpellier-bike-counter.clairdev.com",
+    description: "Compteur de vélos à Montpellier",
+    image: "/icons/projects/montpellier-bike-counter.png",
     color: "",
   },
   {
     id: 12,
     title: "Montpellier Maisons Pour Tous",
-    url: "https://montpellier-maisons-pour-tous.vercel.app/",
+    url: "https://maisons-pour-tous-montpellier.clairdev.com",
     description: "Les maisons pour tous de Montpellier.",
     image: "/icons/projects/montpellier-maisons-pour-tous.jpg",
     color: "",
@@ -20,7 +28,7 @@ export const projectsData: CardWithIDType[] = [
   {
     id: 9,
     title: "TaM API Alerts",
-    url: "https://x-notif-tam.vercel.app/",
+    url: "https://x-notif-tam.clairdev.com",
     description: "API pour les alertes des transports publiques de Montpellier TaM API.",
     image: "/icons/projects/TaMAlertsAPI.jpg",
     color: "",
@@ -28,7 +36,7 @@ export const projectsData: CardWithIDType[] = [
   {
     id: 11,
     title: "Montpellier Sabines Bus",
-    url: "https://montpellier-bus.vercel.app/",
+    url: "https://montpellier-bus.clairdev.com",
     description: "Afficher les bus de la gare routière Sabines de Montpellier en temps réel.",
     image: "/icons/projects/montpellier-bus.jpg",
     color: "",
@@ -49,17 +57,9 @@ export const projectsData: CardWithIDType[] = [
     image: "/icons/projects/yearprogress.png",
   },
   {
-    id: 1,
-    title: "Tramway Montpellier",
-    url: "https://tram-montpellier.vercel.app/",
-    description: "Infos trafic tramway de Montpellier.",
-    image: "/icons/projects/tram-montpellier.jpg",
-    color: "",
-  },
-  {
     id: 7,
     title: "MapMoji",
-    url: "https://mapmoji.vercel.app/",
+    url: "https://mapmoji.clairdev.com",
     description: "Visualisez la météo avec des emojis sur une carte. 🌄",
     image: "/icons/projects/mapmoji.jpg",
     color: "",
@@ -70,6 +70,14 @@ export const projectsData: CardWithIDType[] = [
     url: "https://mastermind-react.netlify.app/",
     description: "Jeu de mastermind en React.",
     image: "/icons/projects/mastermind.jpg",
+    color: "",
+  },
+  {
+    id: 0,
+    title: "2hdp+",
+    url: "https://2hdp.clairdev.com",
+    description: "2H de perdues en version améliorée.",
+    image: "/icons/projects/2hdp.jpg",
     color: "",
   },
   {
