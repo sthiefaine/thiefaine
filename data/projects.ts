@@ -2,6 +2,14 @@ import { CardWithIDType } from "@/types";
 
 export const projectsData: CardWithIDType[] = [
   {
+    id: 22,
+    title: "Find It",
+    url: "https://find-it.clairdev.com",
+    description: "Un jeu d'observation : retrouvez le portrait caché dans la foule.",
+    image: "/icons/projects/find-it.jpg",
+    color: "",
+  },
+  {
     id: 15,
     title: "Flécho",
     url: "https://flecho.clairdev.com/fr",
