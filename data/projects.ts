@@ -54,6 +54,7 @@ export const projectsData: CardWithIDType[] = [
     title: "Encadrement des loyers",
     url: "https://encadrement-des-loyers.clairdev.com",
     description: "Consultez les zones et simulez les plafonds de loyer à Montpellier.",
+    image: "/icons/projects/encadrement-loyers.jpg",
     color: "",
   },
   {
