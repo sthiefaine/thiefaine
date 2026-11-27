@@ -4,7 +4,7 @@ import style from "./pageTitle.module.css";
 import { usePathname } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 export default function PageTitle({ children }: { children: string }) {
-  const pageName = usePathname() ?? null;
+  const pageName = usePathname() ?? "/";
   return (
     <span className={style.container}>
       <Link href="/" className={style.link} aria-label="Page d'accueil">

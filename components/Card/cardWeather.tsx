@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import style from "./card.module.css";
 import { CardType } from "@/types";
 

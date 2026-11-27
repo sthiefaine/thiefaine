@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import { Link } from "next-view-transitions";
 import Image from "next/image";
 import style from "./card.module.css";
@@ -36,9 +34,8 @@ export function Card({
               src={image}
               width="80"
               height="80"
-              priority={true}
+              sizes="80px"
               quality={100}
-              loading="eager"
               alt={title}
             />
           )}

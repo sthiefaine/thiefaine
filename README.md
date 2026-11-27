@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Portfolio de Thiefaine
 
-## Getting Started
+Portfolio construit avec Next.js 16, React 19, TypeScript et Tailwind CSS 4.
 
-First, run the development server:
+## Développement
+
+Node.js 24 LTS est requis. La version est déclarée dans `.nvmrc` et dans
+`package.json` pour les déploiements Vercel.
 
 ```bash
+nvm use
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir http://localhost:3000. La liste des projets se trouve dans
+`data/projects.ts` et leurs captures dans `public/icons/projects`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Vérification
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
 
-## Learn More
+`npm run verify` exécute ces trois vérifications dans cet ordre.
+`npm start` démarre la version de production après la compilation.
 
-To learn more about Next.js, take a look at the following resources:
+## Déploiement
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+La branche de production est `main`. Un push déclenche le déploiement Vercel.
+Le champ `engines.node` impose Node.js `24.x`, même si une ancienne version est
+encore sélectionnée dans les réglages du projet Vercel.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+La police Inter est incluse dans `app/fonts`, avec sa licence SIL Open Font
+License. La compilation ne dépend pas d'un téléchargement depuis Google Fonts.

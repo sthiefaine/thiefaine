@@ -2,14 +2,6 @@
 import { useState, useCallback } from "react";
 import { flushSync } from "react-dom";
 
-declare global {
-  namespace NodeJS {
-    interface Document {
-      startViewTransition?: (callbackOptions?: ViewTransitionUpdateCallback | undefined) => ViewTransition;
-    }
-  }
-}
-
 const useOpen = () => {
   const [status, setStatus] = useState("closed");
 

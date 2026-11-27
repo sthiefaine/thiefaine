@@ -1,19 +1,28 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
 import { ViewTransitions } from "next-view-transitions";
 import "./globals.css";
 import "./variables.css";
 import "./index.css";
 import Header from "@/components/Header/header";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
+  weight: "100 900",
+  style: "normal",
+  display: "swap",
+});
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Thiefaine - Portfolio",
   description: "Thiefaine portfolio développeur Next.js React",
   keywords:
     "Thiefaine, portfolio, développeur, Next.js, React, JavaScript, développeur web",
-  author: "Thiefaine",
+  authors: [{ name: "Thiefaine" }],
+  icons: { icon: "/thief-head.png" },
+  verification: {
+    google: "dEefzALe9pOh3tZfmpZG7yoMJmYaudnQshLvjUhBlbk",
+  },
   openGraph: {
     type: "website",
     locale: "fr_FR",
@@ -28,18 +37,14 @@ export const metadata = {
         alt: "Thiefaine Portfolio",
       },
     ],
-    site_name: "Thiefaine Portfolio",
+    siteName: "Thiefaine Portfolio",
   },
-  additionalMetaTags: [
-    {
-      name: "viewport",
-      content: "width=device-width, initial-scale=1",
-    },
-    {
-      name: "theme-color",
-      content: "#317EFB",
-    },
-  ],
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#317EFB",
 };
 
 export default function RootLayout({
@@ -50,12 +55,6 @@ export default function RootLayout({
   return (
     <ViewTransitions>
       <html lang="fr">
-        <head>
-          <meta charSet="utf-8" />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
-          <link rel="icon" href="/thief-head.png" />
-          <meta name="google-site-verification" content="dEefzALe9pOh3tZfmpZG7yoMJmYaudnQshLvjUhBlbk" />
-        </head>
         <body className={inter.className}>
           <Header />
 

@@ -43,10 +43,6 @@ export interface WeatherData {
 export function getWeatherEmoji(weatherData: WeatherData) {
   const isDay = weatherData.current.is_day;
   const weatherCode = weatherData.current.weather_code;
-  const cloudCover = weatherData.current.cloud_cover;
-  const rain = weatherData.current.rain;
-  const showers = weatherData.current.showers;
-  const snowfall = weatherData.current.snowfall;
 
   const weatherEmojis: {
     [key: number]: { emoji: string; description: string };

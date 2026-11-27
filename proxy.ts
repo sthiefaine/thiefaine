@@ -10,7 +10,7 @@ interface ExtendedNextRequest extends NextRequest {
   };
 }
 
-export function middleware(request: ExtendedNextRequest) {
+export function proxy(request: ExtendedNextRequest) {
   // Destructure geo information with optional chaining
 
   const { geo: { latitude, longitude, country, city } = {} } = request;
